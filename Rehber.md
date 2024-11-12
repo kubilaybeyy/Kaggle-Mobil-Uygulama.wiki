@@ -15,17 +15,9 @@ json: JSON dosyalarını okumak veya yazmak için.
 warnings: Uyarıları bastırmak veya yönetmek için kullanılır.
 
 
-`import pandas as pd `
-`import tensorflow as tf\n`
-`import numpy as np\n`
-`import matplotlib.pyplot as plt`
-`import json`
-`import warnings`
+![image](https://github.com/user-attachments/assets/a8c30d0a-9287-40ed-be86-80fe7f11605f)
+
 
 Devamında random bir seed atanır opsiyonel ardı ardına çalıştırmada sorun yaşanmasın diye.
 
-`seed = 6745`
-`tensorflow.random.set_seed(seed)`
-`np.random.seed(seed)`
-`# Turn off warnings for cleaner looking notebook`
-`warnings.simplefilter('ignore')`
+![image](https://github.com/user-attachments/assets/90d952ef-f387-4b08-8141-328477d82b52)
