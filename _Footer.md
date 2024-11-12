@@ -1,0 +1,1 @@
+Burada Kaggle, Derin Öğrenme, Kotlin ve Android Studio ile ilgili farklı bilgiler bulabilirsiniz.
