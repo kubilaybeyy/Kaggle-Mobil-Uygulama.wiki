@@ -15,9 +15,8 @@ json: JSON dosyalarını okumak veya yazmak için.
 warnings: Uyarıları bastırmak veya yönetmek için kullanılır.
 
 `
-import tensorflow as tf\n
-import numpy as np\n
-import matplotlib.pyplot as plt
-import json
-import warnings
-`
+import tensorflow as tf\n``
+import numpy as np\n`
+`import matplotlib.pyplot as plt`
+`import json`
+`import warnings`
