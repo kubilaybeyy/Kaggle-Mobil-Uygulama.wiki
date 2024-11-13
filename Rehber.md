@@ -22,7 +22,7 @@ Devamında random bir seed atanır opsiyonel ardı ardına çalıştırmada soru
 
 ![image](https://github.com/user-attachments/assets/90d952ef-f387-4b08-8141-328477d82b52)
 
-Modelin yavaş çalışıp yapılan deneme sürelerini uzatmasın diye fotoğraflara yeniden boyutlama yapılır. Bu işlem optimizasyona dahildir.
+Eğer Test, Train yapacağınız verileri önceden belirlemek istiyorsanız ayırma işlemi yapılır. Modelin yavaş çalışıp yapılan deneme sürelerini uzatmasın diye fotoğraflara yeniden boyutlama yapılır. Bu işlem optimizasyona dahildir.
 
 ![image](https://github.com/user-attachments/assets/c24b56f0-7ee4-4203-9e31-43ce8bfaf1f3)
 
