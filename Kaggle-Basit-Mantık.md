@@ -63,25 +63,43 @@ VGG19 ile aynı şekilde kullanabiliyorsunuz ikisindede yapacağınız işleme g
 
 **Doğruluğu yükseltebilecek birkaç ayar:**
 
+
 **Döndürme (Rotation):** Görüntüleri çeşitli açılarla döndürerek modelin farklı açılardaki nesneleri tanıyabilmesini sağlar.
+
 **Çevirme (Flipping):** Görüntüleri yatay veya dikey olarak çevirme modelin doğruluğunu yükseltebilir.
+
 **Ölçeklendirme (Scaling):** Görüntü boyutlarını değiştirerek modelin nesnelerin boyutuna karşı duyarlılığını artırma. Bu özellik eğer düşük ölçekleme yaparsanız modelin hızını da yükseltir model daha hızlı öğrenir.
 Parlaklık ve Kontrast Ayarlama: Görüntülerin parlaklık ve kontrastını değiştirerek çeşitli ışık koşullarında modelin doğruluğunu artırma.
+
 **Gürültü Eklemek (Adding Noise):** Hafif gürültü eklemek, modele farklı durumlarda daha dayanıklı hale getirebilir.
+
 **Önceden Eğitilmiş Modeller (Pre-trained Models):** ResNet, VGG, Inception, EfficientNet gibi ImageNet üzerinde eğitilmiş modelleri kullanmak, özellik çıkarma konusunda daha iyi sonuçlar verir.
+
 **Transfer Öğrenme (Transfer Learning):** Önceden eğitilmiş bir modelin son katmanlarını çıkararak kendi veri kümeniz için yeniden eğitin. Bu, küçük veri kümelerinde bile iyi sonuçlar almanızı sağlar.
+
 **Öğrenme Oranı (Learning Rate):** Modelin eğitimi sırasında ağırlıkların güncellenme hızını kontrol eder. Doğru öğrenme oranı, hızlı ve doğru bir şekilde yakınsama sağlar.
+
 **Batch Size:** Batch boyutunu ayarlayarak daha stabil ve hızlı eğitim sağlayabilirsiniz. Küçük batch’ler genel olarak daha iyi genelleme yapabilirken, büyük batch’ler eğitimi hızlandırır.
+
+
 **Epoch Sayısı:** Fazla epoch aşırı öğrenmeye neden olabilir, az epoch ise modelin yeterince öğrenmemesine yol açabilir. Doğru epoch sayısını early stopping ile belirleyebilirsiniz.
+
 **Step Decay:** Belli epoch sayısından sonra öğrenme oranını düşürür. Step Decay, eğitim sırasında belirli bir hızla yakınsama sağlayıp, ardından daha küçük adımlarla daha hassas bir minimum noktaya ulaşmak istendiğinde kullanılır.
 ![image](https://github.com/user-attachments/assets/035603f5-1097-4bb7-8706-33e2966f2052)
 
 **Exponential Decay:** Modelin sürekli ve kademeli bir şekilde daha küçük adımlarla yakınsama sağlamasına yardımcı olur. Özellikle büyük veri kümelerinde veya aşamalı olarak daha küçük adımlarla optimuma ulaşılması gereken durumlarda kullanılır. Kullanımı Step Decay ile aynıdır.
+
 **Reduce on Plateau:** Modelin performansı belli bir noktada durursa öğrenme oranını düşürür.
-**Dropout: **Eğitim sırasında rastgele nöronları devre dışı bırakarak modelin fazla bağımlı olmasını engeller.
+
+**Dropout:* *Eğitim sırasında rastgele nöronları devre dışı bırakarak modelin fazla bağımlı olmasını engeller.
+
 **L2 Düzenleme (Weight Decay):** Ağır ağırlıkların etkisini sınırlar, bu da aşırı öğrenmeyi azaltır.
-**DataSet Geliştirme:** Modelin doğruluğunu artırmanın en doğrudan yollarından biri daha büyük ve çeşitli bir veri kümesi kullanmaktır. Veri kümenizi genişleterek, modelin daha farklı örnekler görmesini sağlayabilir ve genel performansını artırabilirsiniz.
+
+**DataSet Geliştirme:** Modelin doğruluğunu artırmanın en doğrudan yollarından biri daha büyük ve çeşitli bir veri kümesi kullanmaktır. Veri kümenizi 
+genişleterek, modelin daha farklı örnekler görmesini sağlayabilir ve genel performansını artırabilirsiniz.
+
 **Renk Kanalları:** Renk alanındaki özellikler veya tek renk kanallarında analiz yapmak performans iyileştirebilir.
+
 **Kenar Algılama:** Kenar algılama teknikleri (örneğin, Sobel veya Canny filtresi), nesneleri sınıflandırmada ek bilgi sağlayabilir.
 Görüntü piksellerini normalleştirmek (örneğin, 0-1 aralığına getirmek veya ortalamayı çıkarmak) modelin daha stabil bir şekilde öğrenmesine yardımcı olur. Ayrıca modelin hızlı ve kararlı bir yakınsama sağlaması için verilerin belirli bir dağılıma sahip olması önerilir.
 Modeli farklı doğrulama ve test veri kümeleri üzerinde test etmek, doğruluğunu gerçek veri üzerindeki performansına göre ayarlamanıza olanak tanır. Özellikle çapraz doğrulama (cross-validation) ile modeli daha iyi bir şekilde değerlendirebilirsiniz.
