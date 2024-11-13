@@ -11,6 +11,7 @@ Basit bir Kullanım gösterimi.
 
 
 ![image](https://github.com/user-attachments/assets/a8c30d0a-9287-40ed-be86-80fe7f11605f)
+
 tensorflow (tf): Derin öğrenme modeli oluşturmak, veri işlemek ve GPU’yu yönetmek için kullanılan ana kütüphane.
 numpy: Matematiksel işlemler ve diziler üzerinde çalışmak için kullanılır.
 matplotlib.pyplot (plt): Görselleştirme yapabilmek için.
@@ -27,8 +28,9 @@ Eğer Test, Train yapacağınız verileri önceden belirlemek istiyorsanız ayı
 ![image](https://github.com/user-attachments/assets/c24b56f0-7ee4-4203-9e31-43ce8bfaf1f3)
 
 Daha sonra istenilen modele geçilir yada biraz daha ileri gidilmek istenirse kendi modelinizi oluşturabilirsiniz.
-VGG19
+### VGG19
 ![image](https://github.com/user-attachments/assets/846af4a0-8753-4f13-80b4-d36f9568bb48)
+
 VGG19: VGG19 modeli, özellikle görüntü sınıflandırma için çok kullanılan bir konvolüsyonel sinir ağıdır. keras.applications modülünden çağırılır.
 input_shape=(224,224,3): Giriş boyutları (224, 224, 3) olarak belirlenmiştir, bu da modelin 224x224 boyutunda ve 3 renk kanalına (RGB) sahip görüntülerle çalışacağını belirtir.
 weights='imagenet': Model, ImageNet üzerinde önceden eğitilmiş ağırlıklarla başlatılır. Bu, modelin birçok temel görüntü özelliğini zaten öğrenmiş olduğu anlamına gelir.
@@ -44,3 +46,12 @@ activation='softmax': softmax aktivasyon fonksiyonu, dört çıkış biriminin h
 Model(inputs=vgg.input, outputs=prediction): Yeni bir model oluşturulur. VGG19 modelinin girişini (vgg.input) kullanır ve sınıflandırma katmanında verilen çıkışları (prediction) üretir.
 modelvgg.summary(): Modelin özetini ekrana yazdırır. Bu, modelin katman sayısını, her katmandaki parametre sayısını ve toplam parametre sayısını gösterir.
 Bu kod, özellik çıkarma için önceden eğitilmiş VGG19 modelini kullanarak, yeni sınıflandırma katmanları ekleyip, dört sınıfa ayrılan bir görüntü sınıflandırma modeli oluşturur.
+
+![image](https://github.com/user-attachments/assets/2a000495-86b7-4234-a8ad-cd0be9bd8432)
+
+modelvgg.evaluate ifadesi, modelvgg modelini validation_dataset veri kümesi üzerinde değerlendirir ve belirli değerlendirme ölçütleri döndürür. 
+loss: Modelin tahminlerindeki hata oranıdır loss kayıp olarak nitelendirilir ve yüksek loss yüksek kayıp yüksek hata anlamına gelir.
+
+auc: AUC, modelin sınıflandırma doğruluğunu gösterir ve 1’e yakın bir değer, yüksek bir ayırt ediciliği işaret eder.
+
+accuracy: Modelin doğruluk oranını temsil eder.
