@@ -6,7 +6,7 @@ Kaggle ve Mobil uygulamalarda kullanılan kotlin dili son derece uyumludur. O y�
 
 Derin öğrenme modelleri ile çalışırken, verilerin ön işlenmesi, modele doğru bir şekilde sunulması ve öğrenme sürecinin etkin bir şekilde yönetilmesi gereklidir. Ayrıca, modelin mobil bir platformda çalıştırılacak olması durumunda, cihazların sınırlı işlemci gücü ve bellek kapasitesi gibi faktörler de göz önünde bulundurulmalı ve modelin performans optimizasyonları yapılmalıdır. Projede kullanılacak veri seti belirlenirken, veri sayısı, sınıf dengesi, kalite ve çeşitlilik gibi unsurlar incelenmeli; ardından veriler, eğitilecek modelin yapısına uygun olacak şekilde ölçeklendirilip işlenmelidir.
 
-Öncelikle Derin Öğrenmenin nasıl kullanıldığı ne yapılması gerektiğini python dilinde basitçe inceleyelim. 
+Öncelikle Derin Öğrenmenin nasıl kullanıldığı ne yapılması gerektiğini python dilinde basitçe inceleyelim. Eklememiz gerekiyor windowsta tensorflow artık desteklenmemektedir. Eski sürümlerini araştırarak kurulması gerekiyor. Tensorflow desteğine linux sistemlerinden devam ediyor.
 Basit bir Kullanım gösterimi.
 
 
