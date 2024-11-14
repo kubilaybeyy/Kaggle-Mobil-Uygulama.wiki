@@ -56,7 +56,7 @@ auc: AUC, modelin sınıflandırma doğruluğunu gösterir ve 1’e yakın bir d
 
 accuracy: Modelin doğruluk oranını temsil eder.
 
-###ResNet50
+### ResNet50
 ![image](https://github.com/user-attachments/assets/31835814-db7b-4b43-9f64-0ccab34a8f4d)
 ResNet50 modeli, çok katmanlı bir konvolüsyonel sinir ağıdır ve görüntü sınıflandırma gibi görevlerde oldukça etkilidir ve genellikle kullanılır.
 VGG19 ile aynı şekilde kullanabiliyorsunuz ikisindede yapacağınız işleme göre doğruluk oranını yükseltmek için yapabilceğiniz birsürü eklenti var. Mesela fotoğraflar üzerinde işlem yaptığınızda eğer fotoğrafta çıkarım yapması gereken yere odaklayabilirseniz fotoğrafı keserek ayar çekerek. Model daha yüksek verimler alır. Onun haricinde fotoğraflar konusunda modelin doğruluğunu yükseltmek için yapabilceğiniz filtreler var. Bu filtreleri sırayla deneyip modelinizin sonuçlarını inceleyebilirsiniz. Dikkat edilmesi gerekenlerden konulardan biri de kırpma ve yeniden boyutlandırma işlemidir. Genelde datasetteki fotoğrafların çözünürlükleri, boyutları farklıdır o yüzden bir işlem yaparken fotoğrafların genelini incelemek gerekir.
