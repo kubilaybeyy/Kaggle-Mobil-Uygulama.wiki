@@ -1,16 +1,23 @@
 Kotlin, 2011 yılında JetBrains tarafından geliştirilmiş modern, statik olarak yazılan bir programlama dilidir. Java Virtual Machine (JVM) üzerinde çalışır ve ayrıca JavaScript ile Native kod üretme desteği de sunar. 2017'de Google, Kotlin'i Android uygulama geliştirme için resmi olarak desteklenen bir dil olarak duyurdu. Kotlin, özellikle modern yazılım geliştirme için pratik özellikler sunarak Java'ya bir alternatif olarak görülmektedir.
 
-Uygulama yapmak için javanın karşısında alternatif bir seçim sunar. Daha modern bir dildir ve Java karşısında yazım kolaylığı sağlar.
+Uygulama yapmak için javanın karşısında alternatif bir seçim sunar. Daha modern bir dildir ve Java karşısında yazım kolaylığı sağlar. Intellij Idea ile kolayca kullanabilirsiniz.
 
 ### Kotlin Özellikleri
+
+![image](https://github.com/user-attachments/assets/2547b5bd-60f1-4100-83a4-3a1b0bf5fe70)
 
 Kotlin statik yazılan bir dildir. Değişken türleri derleme sırasında belirlenir. val ve var şeklinde 2 farklı tanımlama vardır. 
 val: Sabit bir değişken tanımlar. Atandıktan sonra değeri değiştirilemez.
 var: Değişken bir tanım sağlar. Değeri atanıp güncellenebilir.
-![image](https://github.com/user-attachments/assets/183831fc-b5cf-4929-bdcf-e60908843517)
+![image](https://github.com/user-attachments/assets/fca511c1-a27a-4c97-82ca-0e21f0921f37)
+
+Veri tiplerinin kullanımı.
+![image](https://github.com/user-attachments/assets/6a86d9b9-0a03-4a90-84bf-07e6aecb47b0)
+
+
 
 Null olabilecek veriler için kolaylık sağlar. 
-![image](https://github.com/user-attachments/assets/24df159c-e6e4-408c-b6bc-2f475e3530e5)
+![image](https://github.com/user-attachments/assets/3ab5427e-0134-4542-956e-25e2a06c7c1a)
 Null güvenliği için !! operatörü ile null olmayan bir değere dönüştürülebilir.
 
 
