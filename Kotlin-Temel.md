@@ -16,32 +16,48 @@ Veri tiplerinin kullanımı.
 
 ![image](https://github.com/user-attachments/assets/c2db48ba-5327-49bc-add8-af1d2ff7b829)
 
+Matematik işlemlerinde kolaylık sağlar.
+
+![image](https://github.com/user-attachments/assets/1c629cd7-bcea-4068-871b-e9050750e3b1)
+
+If Else kullanımı.
+![image](https://github.com/user-attachments/assets/fee4fa8c-d213-4128-ab1d-21e0f877b0c4)
+
+For basitleştirilmiş kullanımı.
+![image](https://github.com/user-attachments/assets/19b1c8a8-0e09-4768-968c-73ba8d2ee55f)
 
 
 Null olabilecek veriler için kolaylık sağlar. 
-![image](https://github.com/user-attachments/assets/3ab5427e-0134-4542-956e-25e2a06c7c1a)
+![image](https://github.com/user-attachments/assets/0a007a35-bd9a-4801-8b94-81b6e7fef168)
 Null güvenliği için !! operatörü ile null olmayan bir değere dönüştürülebilir.
 
 
 Extension Functions (Genişletme Fonksiyonları)
 Kotlin, mevcut sınıflara yeni işlevler eklemeye izin verir:
-![image](https://github.com/user-attachments/assets/286930b2-a7fb-47c4-a7e3-282f95d7b0f6)
+
+![image](https://github.com/user-attachments/assets/bbfaf523-62e7-4111-8f95-44f00cc1f150)
 
 Veri Sınıfları (Data Classes)
 Kotlin, data class yapısı ile veri sınıflarının otomatik olarak equals(), hashCode(), toString() gibi işlevleri sağlamasını kolaylaştırır:
-![image](https://github.com/user-attachments/assets/68c4698b-78a5-4c45-823d-cedaa9b411eb)
+
+![image](https://github.com/user-attachments/assets/ed3cb98d-c537-4e72-a5b7-a3463e787001)
 
 Koşullu İfadeler
 Kotlin’de if ifadeleri tek bir değer döndürebilir, bu sayede if yapısını doğrudan bir değişkene atayabilirsiniz:
-![image](https://github.com/user-attachments/assets/5b4b3d46-f038-42f6-9b8b-099b7f920c1e)
+
+![image](https://github.com/user-attachments/assets/a97d331a-e8dc-4d11-bab1-b943bfdb81f1)
 
 Döngüler
-Kotlin for, while, ve do-while döngülerini destekler. for döngüsü özellikle koleksiyonlar üzerinde kullanılır:
-![image](https://github.com/user-attachments/assets/994d0830-d5c0-435e-b3d8-d8ac4d737605)
+For döngüsünün örnek kullanımlarından biri:
+
+![image](https://github.com/user-attachments/assets/1e337215-dce7-4ab5-983d-c79159fe59d8)
 
 Listeleme
 Kotlin, liste, küme ve harita gibi koleksiyon yapıları sunar. List, Set ve Map koleksiyonları varsayılan olarak immutabledır (değiştirilemez), ancak mutableListOf, mutableSetOf gibi yapılarla mutable (değiştirilebilir) koleksiyonlar oluşturulabilir.
-![image](https://github.com/user-attachments/assets/863c3edc-2e5e-47ec-a9e0-b0057a46121f)
+
+![image](https://github.com/user-attachments/assets/9f8dbd4b-eef4-422c-bb9f-be68ca991760)
+![image](https://github.com/user-attachments/assets/cfe4f500-457d-4195-8589-7e6cf0bf9486)
+
 
 Nesne Yönelimli Özellikler
 Kotlin, nesne yönelimli programlama özelliklerini destekler:
@@ -49,7 +65,8 @@ Kotlin, nesne yönelimli programlama özelliklerini destekler:
 Sınıflar: class anahtar kelimesi ile tanımlanır.
 Soyut Sınıflar ve Arayüzler: abstract ve interface anahtar kelimeleri ile tanımlanır.
 Kalıtım: Kotlin’de sınıflar varsayılan olarak finaldir ve open anahtar kelimesi ile kalıtıma izin verilir.
-![image](https://github.com/user-attachments/assets/f2996e24-fa3c-4e24-aa42-d8076276e102)
+
+![image](https://github.com/user-attachments/assets/4f7c54d5-d92f-4c3d-9610-a8faa34854d5)
 
 ### Kotlin'in Kullanım Alanları
 a. Android Geliştirme
