@@ -1,4 +1,4 @@
-``# Derin Öğrenme ve Kaggle Kütüphanesine Giriş.
+## Derin Öğrenme ve Kaggle Kütüphanesine Giriş.
 
 Derin öğrenmede Kaggle ve kütüphanesi en çok kullanılan yaklaşım yöntemlerinden biridir. https://www.kaggle.com, sitesinde sınırsız içerik bulunmaktadır.
 
