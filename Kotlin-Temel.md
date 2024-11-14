@@ -9,10 +9,12 @@ Uygulama yapmak için javanın karşısında alternatif bir seçim sunar. Daha m
 Kotlin statik yazılan bir dildir. Değişken türleri derleme sırasında belirlenir. val ve var şeklinde 2 farklı tanımlama vardır. 
 val: Sabit bir değişken tanımlar. Atandıktan sonra değeri değiştirilemez.
 var: Değişken bir tanım sağlar. Değeri atanıp güncellenebilir.
+
 ![image](https://github.com/user-attachments/assets/fca511c1-a27a-4c97-82ca-0e21f0921f37)
 
 Veri tiplerinin kullanımı.
-![image](https://github.com/user-attachments/assets/6a86d9b9-0a03-4a90-84bf-07e6aecb47b0)
+
+![image](https://github.com/user-attachments/assets/c2db48ba-5327-49bc-add8-af1d2ff7b829)
 
 
 
