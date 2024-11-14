@@ -68,6 +68,7 @@ Soyut Sınıflar ve Arayüzler: abstract ve interface anahtar kelimeleri ile tan
 Kalıtım: Kotlin’de sınıflar varsayılan olarak finaldir ve open anahtar kelimesi ile kalıtıma izin verilir.
 
 ![image](https://github.com/user-attachments/assets/4f7c54d5-d92f-4c3d-9610-a8faa34854d5)
+
 ![image](https://github.com/user-attachments/assets/f6c70063-2999-458b-95c2-6e8c5bf138a9)
 
 
