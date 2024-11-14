@@ -21,6 +21,7 @@ Matematik işlemlerinde kolaylık sağlar.
 ![image](https://github.com/user-attachments/assets/1c629cd7-bcea-4068-871b-e9050750e3b1)
 
 If Else kullanımı.
+
 ![image](https://github.com/user-attachments/assets/fee4fa8c-d213-4128-ab1d-21e0f877b0c4)
 
 For basitleştirilmiş kullanımı.
